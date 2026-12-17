@@ -69,3 +69,39 @@ Estes Termos e Condições podem ser atualizados periodicamente. O uso continuad
 11. Lei Aplicável e Contato
 
 Estes termos são regidos pelas leis do país de residência do responsável pelo bot. Para dúvidas, solicitações ou denúncias de uso indevido, entre em contato com o responsável pelo bot pelo servidor de suporte ou pelo repositório do projeto.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Termos de Serviço: 1. Aceitação e Visão Geral
+
+Estes Termos de Serviço regulam o acesso e o uso do FCC, um bot para Discord criado para permitir o uso do Free Claude Code por meio de um token de bot do Discord. Ao adicionar o bot a um servidor, interagir com ele ou usar qualquer um de seus comandos, você concorda com estes termos. Se não concordar, não utilize o serviço. O uso do FCC também deve respeitar os Termos de Serviço e as Diretrizes da Comunidade do Discord.
+
+2. Descrição e Disponibilidade do Serviço
+
+O FCC é oferecido de forma gratuita e permite que usuários enviem solicitações ao Claude Code por meio de comandos ou mensagens no Discord. O serviço pode ser modificado, limitado, suspenso ou descontinuado a qualquer momento, sem aviso prévio. Não há garantia de disponibilidade contínua, de tempo de resposta ou de manutenção de funcionalidades específicas. O funcionamento do bot depende de serviços de terceiros, como o Discord e o Claude Code, cujas mudanças ou indisponibilidades podem afetar o FCC.
+
+3. Contas, Servidores e Token
+
+Para usar o bot, o usuário deve ter uma conta válida no Discord e cumprir a idade mínima exigida pela plataforma em seu país. Administradores que adicionam o FCC a um servidor são responsáveis pelas permissões concedidas ao bot e por garantir que os membros do servidor sigam estas regras. Quem hospeda a instância do bot é responsável por manter o token do bot em segurança, nunca o divulgando publicamente, e por revogá-lo e gerar um novo em caso de vazamento.
+
+4. Uso Aceitável
+
+O usuário concorda em usar o FCC apenas para fins legais e de forma responsável. É proibido usar o serviço para atividades ilegais, fraudulentas ou abusivas, para spam ou assédio, para criar ou distribuir códigos maliciosos, para tentar burlar limites de uso, explorar falhas ou sobrecarregar a infraestrutura, ou para obter acesso não autorizado ao token, ao código interno ou aos sistemas do bot. Também é proibido revender ou explorar comercialmente o serviço sem autorização.
+
+5. Conteúdo Gerado e Dados
+
+As respostas e os códigos fornecidos pelo bot são gerados por inteligência artificial e podem conter erros, imprecisões ou vulnerabilidades. O usuário é o único responsável por revisar, testar e validar o conteúdo antes de utilizá-lo. O bot pode processar mensagens, comandos e informações básicas do Discord, como ID de usuário, servidor e canal, apenas para o funcionamento do serviço. Não envie senhas, chaves de API, tokens ou outros dados confidenciais.
+
+6. Propriedade Intelectual
+
+O FCC não é afiliado, patrocinado ou endossado pela Anthropic ou pelo Discord. Os nomes Claude, Claude Code e Discord, bem como seus logotipos, pertencem aos seus respectivos proprietários. O código e os elementos próprios do bot permanecem sujeitos à licença indicada no repositório do projeto, quando houver.
+
+7. Isenção de Garantias e Limitação de Responsabilidade
+
+O serviço é fornecido "como está" e "conforme disponível", sem garantias de qualquer tipo, expressas ou implícitas. Na medida permitida pela lei, o responsável pelo bot não responde por perdas de dados, danos a sistemas, lucros cessantes, interrupções do serviço, uso indevido por terceiros ou quaisquer consequências decorrentes do uso do conteúdo gerado ou da indisponibilidade de serviços de terceiros.
+
+8. Suspensão e Encerramento
+
+O acesso ao bot pode ser limitado, suspenso ou encerrado a qualquer momento, com ou sem aviso prévio, especialmente em caso de violação destes termos. O usuário pode deixar de usar o serviço quando quiser, e administradores podem remover o bot de seus servidores a qualquer tempo.
+
+9. Alterações, Lei Aplicável e Contato
+
+Estes termos podem ser atualizados periodicamente, e o uso continuado do bot após as alterações significa aceitação da versão mais recente. Eles são regidos pelas leis do país de residência do responsável pelo bot. Para dúvidas, solicitações de remoção de dados ou denúncias de uso indevido, entre em contato com o responsável pelo bot pelo servidor de suporte ou pelo repositório do projeto.
