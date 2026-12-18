@@ -105,3 +105,39 @@ O acesso ao bot pode ser limitado, suspenso ou encerrado a qualquer momento, com
 9. Alterações, Lei Aplicável e Contato
 
 Estes termos podem ser atualizados periodicamente, e o uso continuado do bot após as alterações significa aceitação da versão mais recente. Eles são regidos pelas leis do país de residência do responsável pelo bot. Para dúvidas, solicitações de remoção de dados ou denúncias de uso indevido, entre em contato com o responsável pelo bot pelo servidor de suporte ou pelo repositório do projeto.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Política de Privacidade: 1. Introdução
+
+Esta Política de Privacidade explica como o FCC, um bot para Discord criado para permitir o uso do Free Claude Code por meio de um token de bot do Discord, trata as informações dos usuários. Ao adicionar o bot a um servidor, interagir com ele ou usar qualquer um de seus comandos, você concorda com as práticas descritas aqui. Se não concordar, deixe de usar o bot.
+
+2. Dados Coletados
+
+O FCC pode processar as mensagens, comandos e conteúdos que você envia ao bot, além de informações básicas fornecidas pelo Discord, como ID de usuário, nome de usuário, ID do servidor e ID do canal. O bot não coleta intencionalmente dados como e-mail, endereço, telefone ou informações de pagamento. Pedimos que você não envie senhas, chaves de API, tokens ou outros dados pessoais confidenciais.
+
+3. Uso dos Dados
+
+Os dados são usados exclusivamente para o funcionamento do bot: receber comandos, enviar solicitações ao Claude Code, retornar respostas, aplicar limites de uso e prevenir abusos. Não utilizamos seus dados para publicidade, perfis comerciais ou qualquer finalidade não relacionada ao serviço.
+
+4. Compartilhamento com Terceiros
+
+Não vendemos nem alugamos dados pessoais. As informações podem ser compartilhadas apenas quando necessário para o funcionamento do serviço, como no envio do conteúdo das solicitações ao Claude Code, ou quando exigido por lei ou ordem judicial. Esses serviços de terceiros, como o Discord e o Claude Code, possuem suas próprias políticas de privacidade, que recomendamos consultar. O FCC não é afiliado, patrocinado ou endossado pela Anthropic ou pelo Discord.
+
+5. Armazenamento e Retenção
+
+Os dados são mantidos apenas pelo tempo necessário para o funcionamento do bot ou conforme exigido por lei. Dependendo da configuração de quem hospeda a instância, registros (logs) técnicos podem ser armazenados temporariamente para depuração e segurança. O conteúdo das conversas não é mantido de forma permanente, salvo quando indicado de outra forma pelo responsável pelo bot.
+
+6. Segurança
+
+Adotamos medidas razoáveis para proteger as informações, incluindo a proteção do token do bot, que é uma credencial privada e nunca deve ser divulgada. Ainda assim, nenhum sistema é totalmente seguro, e não é possível garantir proteção absoluta contra acessos não autorizados.
+
+7. Seus Direitos
+
+Você pode solicitar informações sobre os dados tratados, a correção ou a exclusão deles, conforme a legislação aplicável, como a LGPD no Brasil. Para isso, entre em contato com o responsável pelo bot. Você também pode parar de usar o serviço a qualquer momento, e administradores podem remover o bot de seus servidores.
+
+8. Menores de Idade
+
+O FCC não é destinado a menores de idade abaixo do mínimo exigido pelo Discord em seu país. Não coletamos intencionalmente dados de pessoas que não atendam a esse requisito. Caso identifique esse tipo de uso, entre em contato para que os dados sejam removidos.
+
+9. Alterações e Contato
+
+Esta política pode ser atualizada periodicamente, e o uso continuado do bot após as alterações significa aceitação da versão mais recente. Para dúvidas, solicitações de acesso ou exclusão de dados e denúncias de uso indevido, entre em contato com o responsável pelo bot pelo servidor de suporte ou pelo repositório do projeto.
